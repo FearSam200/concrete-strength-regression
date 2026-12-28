@@ -2,9 +2,9 @@
 
 This project helps predict the **28-day compressive strength of concrete** from its mix ingredients.
 
-## Use the app
+## Use the live app
 
-The app is built with Gradio and can be run locally or deployed to Hugging Face Spaces.
+[Open the Concrete Strength Predictor](https://fearsam200-concrete-strength-regression-sourceapp-gllkng.streamlit.app/)
 
 No coding is required:
 
@@ -40,8 +40,7 @@ In simple terms:
 
 ## Project files
 
-- `app.py` — deployment entry point for Gradio
-- `source/app.py` — the Gradio prediction app
+- `source/app.py` — the Streamlit prediction app
 - `dropout_model.joblib` — the trained prediction model
 - `concrete_strength.csv` — the source dataset
 - `chart_cost_strength.png` — cost and strength comparison
